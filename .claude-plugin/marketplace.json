@@ -1,0 +1,21 @@
+{
+  "name": "claude-cortex",
+  "owner": {
+    "name": "Cro",
+    "url": "https://github.com/Revaldyhfz"
+  },
+  "metadata": {
+    "description": "Portable memory for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "cortex",
+      "source": "./plugins/cortex",
+      "description": "Persistent memory for Claude Code: auto-loads your working memory on session start, auto-saves state when a conversation ends, fast FTS5 recall, an optional Obsidian vault mode, and a token-free cosmos GUI. Zero dependencies.",
+      "version": "0.1.0",
+      "category": "memory",
+      "keywords": ["memory", "obsidian", "fts5", "recall", "context", "second-brain"]
+    }
+  ]
+}

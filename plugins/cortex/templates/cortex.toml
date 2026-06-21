@@ -1,0 +1,18 @@
+# cortex configuration. Copy to your store's .cortex/cortex.toml and edit.
+# Two modes: "standalone" (self-contained .cortex/) or "vault" (Obsidian).
+
+mode = "standalone"
+
+# Auto-save gate: minimum seconds between auto-saves (the Stop hook won't nag
+# more often than this).
+autosave_interval = 600
+
+# ── Obsidian vault mode ──────────────────────────────────────────────────────
+# Uncomment and point cortex at your vault. Sessions become native, linked notes
+# in your vault — they show up in your Obsidian graph, backlinks, and Dataview.
+#
+# mode            = "vault"
+# vault_root      = "~/MyVault"
+# notes_dir       = "AI"            # where session/memory notes are written
+# daily_notes_dir = "Daily"         # optional: append a session bullet here
+# index_globs     = ["AI/**", "Projects/**"]   # what cortex indexes for recall

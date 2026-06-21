@@ -1,0 +1,12 @@
+{
+  "name": "cortex",
+  "version": "0.1.0",
+  "description": "Persistent, portable memory for Claude Code — auto-load on session start, auto-save on session end, fast FTS5 recall, Obsidian vault mode, and a token-free cosmos GUI. Zero dependencies (Python stdlib only).",
+  "author": {
+    "name": "Cro",
+    "url": "https://github.com/Revaldyhfz"
+  },
+  "homepage": "https://github.com/Revaldyhfz/claude-cortex",
+  "license": "MIT",
+  "keywords": ["memory", "obsidian", "fts5", "recall", "context", "second-brain"]
+}
